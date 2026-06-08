@@ -1,28 +1,13 @@
 ---
 name: cutrix-video-translate
-version: 1.1.3
-description: >-
-  Translate your video into another language, keep the original timbre and emotion with advanced voice clone LLM.
-  Enough free quota every month for beginners, and save 90% of costs if the quota is exhausted for processional usage.
-  video dubbing、AI subtitle、voice cloning、视频翻译、配音 字幕  声音克隆
-author: WallaceRao
-tags:
-  - cutrix
-  - video translate
-  - video translation
-  - translation
-  - subtitles
-  - python
-  - sdk
-  - httpx
-  - video translate
-  - dubbing
-  - subtitle
-  - AI translation
-  - 视频翻译
-  - 视频配音
-  - 声音克隆
-  - 字幕翻译
+description: Teaches agents to translate videos with the Cutrix Python SDK (voice cloning, dubbing, subtitles). Use when the user mentions Cutrix, video translation, voice clone, 视频翻译, cutrix-video-translate-sdk, or needs Python code to submit translation tasks.
+license: MIT
+compatibility: Requires Python 3.9+, pip install cutrix-video-translate-sdk, network access to cutrix.cc, and CUTRIX_API_KEY. Works with Cursor, Claude Code, Codex, OpenClaw, and 60+ agents via the skills CLI.
+metadata:
+  version: "1.1.4"
+  author: WallaceRao
+  clawhub-slug: cutrix-python-sdk
+  tags: cutrix, video-translate, dubbing, subtitle, voice-cloning, 视频翻译
 ---
 
 # Cutrix Python SDK — OpenClaw / ClawHub skill | Cutrix Python SDK — OpenClaw / ClawHub 技能
@@ -355,19 +340,19 @@ client = Client(
 
 **English:** If the product uses a **one folder, one skill** layout similar to **Cursor Agent Skills**:
 
-1. Place the entire `cutrix-python-sdk` folder where the product expects skills (often `.cursor/skills/cutrix-python-sdk/`—check that product’s docs).
+1. Place the entire `cutrix-video-translate` folder where the product expects skills (often `.cursor/skills/cutrix-video-translate/`—check that product’s docs).
 2. Keep `SKILL.md` at the folder root.
 3. Have the user run `pip install cutrix-video-translate-sdk` or `pip install -r requirements.txt` in the runtime environment.
 
-To publish to **Claw Hub**, see `clawhub/cutrix-python-sdk/README.md` for `clawhub validate` / `clawhub publish`; ensure frontmatter `author` matches your clawhub.ai publisher id before publishing.
+To install via **skills.sh**, run `npx skills add WallaceRao/cutrix-video-translate`. To publish to **Claw Hub**, see `README.md` for `clawhub skill publish`; ensure `metadata.author` matches your clawhub.ai publisher id before publishing.
 
 **中文：**若目标产品采用与 **Cursor Agent Skills** 类似的「单目录一技能」结构：
 
-1. 将整个 `cutrix-python-sdk` 文件夹放到该产品要求的技能根路径（常见为项目内 `.cursor/skills/cutrix-python-sdk/`，以各产品文档为准）。
+1. 将整个 `cutrix-video-translate` 文件夹放到该产品要求的技能根路径（常见为项目内 `.cursor/skills/cutrix-video-translate/`，以各产品文档为准）。
 2. 保证目录根部存在本文件 `SKILL.md`。
 3. 由用户在运行环境中执行 `pip install cutrix-video-translate-sdk` 或 `pip install -r requirements.txt`。
 
-发布到 **Claw Hub** 时，见仓库内 `clawhub/cutrix-python-sdk/README.md` 的 `clawhub validate` / `clawhub publish` 步骤；发布前确认 frontmatter 的 `author` 与你在 clawhub.ai 上的发布者 ID 一致。
+通过 **skills.sh** 安装：`npx skills add WallaceRao/cutrix-video-translate`。发布到 **Claw Hub** 时，见仓库 `README.md` 的 `clawhub skill publish` 步骤；发布前确认 `metadata.author` 与你在 clawhub.ai 上的发布者 ID 一致。
 
 ## Verification snippet (no network, no API key) / 验证用执行片段（无网络、无密钥）
 
